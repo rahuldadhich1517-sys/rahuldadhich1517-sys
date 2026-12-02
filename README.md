@@ -19,7 +19,7 @@
 
 I'm a **Full-Stack Web Developer with 2.4 years of experience** building scalable and high-performance web applications.
 
-I work primarily with **React.js, Node.js, Express.js, TypeScript, SQL, and Azure**, with hands-on experience building production applications, reusable UI systems, authentication flows, APIs, state management architectures, and containerized environments.
+I work primarily with **React.js, Node.js, Express.js, TypeScript, SQL, and Azure**, with hands-on experience building production applications, reusable UI systems, authentication flows, APIs, state management, and Dockerized deployments.
 
 ```text
 💻 Full-Stack Development
@@ -35,6 +35,41 @@ I work primarily with **React.js, Node.js, Express.js, TypeScript, SQL, and Azur
 ```
 
 > I enjoy turning complex requirements into clean, scalable, and maintainable web applications.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rahuldadhich1517-sys&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahuldadhich1517-sys&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rahuldadhich1517-sys&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## �� Featured Projects
+
+<p align="center">
+
+<a href="https://github.com/rahuldadhich1517-sys/rahuldadhich1517-sys.github.io">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rahuldadhich1517-sys&repo=rahuldadhich1517-sys.github.io&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/rahuldadhich1517-sys/math-statistics-toolkit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rahuldadhich1517-sys&repo=math-statistics-toolkit&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/rahuldadhich1517-sys/number-conversion-kit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rahuldadhich1517-sys&repo=number-conversion-kit&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/rahuldadhich1517-sys/pdf-toolkit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rahuldadhich1517-sys&repo=pdf-toolkit&theme=tokyonight&hide_border=true" />
+</a>
+
+</p>
 
 ---
 
@@ -125,28 +160,28 @@ My academic background is in **Artificial Intelligence & Data Science**, and I'm
 
 ```text
 2023
- │
- ├── 👨‍💻 Web Development Internship
- │
- ▼
+  │
+  ├── 👨‍💻 Web Development Internship
+  │
+  ▼
 2024
- │
- ├── 🚀 Full-Stack Web Developer
- │
- ▼
+  │
+  ├── 🚀 Full-Stack Web Developer
+  │
+  ▼
 2025
- │
- ├── ⚛️ React.js
- ├── 🟢 Node.js
- ├── 🔷 TypeScript
- ├── ☁️ Azure
- ├── 🐳 Docker
- └── 🏗️ Production Applications
- │
- ▼
+  │
+  ├── ⚛️ React.js
+  ├── 🟢 Node.js
+  ├── 🔷 TypeScript
+  ├── ☁️ Azure
+  ├── 🐳 Docker
+  └── 🏗️ Production Applications
+  │
+  ▼
 2026
- │
- └── 🤖 Exploring AI + Full-Stack Development
+  │
+  └── 🤖 Exploring AI + Full-Stack Development
 ```
 
 ---
@@ -168,7 +203,7 @@ It's about creating systems that are:
 <p align="center">
 
 <a href="https://linkedin.com/in/rahul-dadhich-a40b67200">
-<img src="https://img.shields.io/badge/LinkedIn-Rahul%20Dadhich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Rahul%20Dadhich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> 
 </a>
 
 <a href="mailto:rahuldadhich1517@gmail.com">
